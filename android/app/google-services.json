@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "254595231012",
+    "project_id": "smartfruit-b61e8",
+    "storage_bucket": "smartfruit-b61e8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:254595231012:android:e4ec1e1730122551d8d7b1",
+        "android_client_info": {
+          "package_name": "com.example.smartfruitapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4foaL3-0CZ0lE7cba3EluByOJlgZzHcg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
