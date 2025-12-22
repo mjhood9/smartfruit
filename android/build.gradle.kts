@@ -18,7 +18,24 @@ subprojects {
 subprojects {
     project.evaluationDependsOn(":app")
 }
-
+subprojects {
+    // Inject namespace into Android Libraries (Plugins)
+    plugins.withType<com.android.build.gradle.LibraryPlugin> {
+        extensions.configure<com.android.build.gradle.LibraryExtension> {
+            if (namespace == null) {
+                namespace = project.group.toString()
+            }
+        }
+    }
+    // Inject namespace into the main App
+    plugins.withType<com.android.build.gradle.AppPlugin> {
+        extensions.configure<com.android.build.gradle.AppExtension> {
+            if (namespace == null) {
+                namespace = project.group.toString()
+            }
+        }
+    }
+}
 tasks.register<Delete>("clean") {
     delete(rootProject.layout.buildDirectory)
 }
